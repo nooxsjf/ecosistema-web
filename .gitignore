@@ -1,0 +1,3 @@
+# Capturas antiguas con tema claro (la pagina no las usa): no se publican
+/img/*.jpg
+!/img/screener-*.jpg

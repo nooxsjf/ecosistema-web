@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitácora del Inversor · Ecosistema de inversión</title>
+<meta name="description" content="Bitácora del Inversor: una web local para tu patrimonio, tu cartera, tu diario de tesis y tu calendario, con un screener y agentes de Claude Code que analizan empresas. Instaladores para Windows y Mac.">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#inicio">Bitácora <span>del Inversor</span></a>
+  <nav aria-label="Secciones">
+    <a href="#que-es">Qué es</a>
+    <a href="#bitacora">La Bitácora</a>
+    <a href="#screener">Screener</a>
+    <a href="#agentes">Agentes</a>
+    <a href="#instalar">Instalar</a>
+    <a class="boton pequeno" href="#descargar">Descargar</a>
+  </nav>
+</header>
+
+<main id="inicio">
+
+<section class="portada">
+  <div class="portada-texto">
+    <p class="antetitulo">Ecosistema de inversión · para Windows y Mac</p>
+    <h1>Tu cartera, tu diario y tus agentes de análisis, en tu propio ordenador.</h1>
+    <p class="entradilla">Una web que funciona en tu equipo para ver todo tu patrimonio, seguir la cartera, escribir la tesis de cada empresa y no perderte unos resultados. Alrededor, un screener y varios agentes de Claude Code que leen informes anuales, resumen resultados y montan modelos y tesis.</p>
+    <p class="nota-datos">Se instala con <strong>tus propios datos</strong>: tu base de datos, tus claves y tu cartera. No recibes datos de nadie y nadie ve los tuyos.</p>
+  </div>
+
+  <div class="descargas" id="descargar">
+    <article class="descarga" data-so="win">
+      <h2>Windows</h2>
+      <p>Windows 10 u 11. Tres ficheros en un ZIP: el instalador y sus instrucciones.</p>
+      <a class="boton" href="descargas/instalador-ecosistema-windows.zip" download>Descargar para Windows</a>
+      <p class="letra-pequena"><span data-version>Versión 1.5.10 · 10/11/2026</span> · <a href="#instalar">cómo se instala</a></p>
+    </article>
+    <article class="descarga" data-so="mac">
+      <h2>Mac <span class="etiqueta">en pruebas</span></h2>
+      <p>macOS reciente, Apple Silicon o Intel. Aún no se ha probado en un Mac real: si algo falla, escribe.</p>
+      <a class="boton" href="descargas/instalador-ecosistema-mac.zip" download>Descargar para Mac</a>
+      <p class="letra-pequena"><span data-version>Versión 1.5.10 · 10/11/2026</span> · <a href="#instalar">cómo se instala</a></p>
+    </article>
+    <p class="aviso-acceso">El código está en repositorios privados: antes de instalar hay que <a href="#acceso">pedir acceso</a>.</p>
+  </div>
+</section>
+
+<figure class="captura captura-portada">
+  <button type="button" class="ampliar" aria-label="Ampliar la captura de Inicio"><img src="img/oscuro/inicio.jpg" width="1600" height="996" alt="Página de inicio de la Bitácora: patrimonio neto, patrimonio invertible, liquidez disponible, resultado de las acciones hoy y una tabla de opciones que piden atención."></button>
+  <figcaption>La página de inicio de la Bitácora, con datos de demostración.</figcaption>
+</figure>
+
+<section id="que-es" class="bloque">
+  <h2>Qué incluye</h2>
+  <p class="intro">Tres piezas que se hablan entre sí. La Bitácora es el centro: guarda los datos y desde ella se lanzan los agentes, que le devuelven lo que encuentran.</p>
+  <div class="piezas">
+    <article>
+      <h3>Bitácora</h3>
+      <p>Web local con todo tu patrimonio (acciones, fondos, cuentas, cripto, inmuebles y deudas), el diario de inversión, el calendario de eventos, el análisis de riesgo y Radar, la lista de empresas que sigues.</p>
+    </article>
+    <article>
+      <h3>Agentes de Claude Code</h3>
+      <p>Modelo histórico, Resumen de resultados, Tesis rápida, Tesis, Actualizar calendario y New-cia. Dejan Excel y PDF en la carpeta de cada empresa.</p>
+    </article>
+    <article>
+      <h3>Screener</h3>
+      <p>Busca acciones por 41 métricas con datos de Yahoo Finance y da de alta en Radar las que te interesen.</p>
+    </article>
+  </div>
+</section>
+
+<section id="bitacora" class="bloque">
+  <h2>La Bitácora, página a página</h2>
+  <p class="intro">Se abre con doble clic y funciona en el navegador, en <code>http://127.0.0.1:8000</code>. El menú tiene cuatro grupos: Patrimonio, Acciones, Empresas y Herramientas. Las capturas son de una instalación de demostración.</p>
+
+  <div class="recorrido">
+    <div class="recorrido-lista" role="tablist" aria-label="Páginas de la Bitácora">
+      <button role="tab" aria-selected="true" data-pagina="patrimonio">Patrimonio</button>
+      <button role="tab" aria-selected="false" data-pagina="fondos">Fondos</button>
+      <button role="tab" aria-selected="false" data-pagina="cartera">Cartera</button>
+      <button role="tab" aria-selected="false" data-pagina="operaciones">Operaciones</button>
+      <button role="tab" aria-selected="false" data-pagina="historico">Histórico</button>
+      <button role="tab" aria-selected="false" data-pagina="analisis">Análisis</button>
+      <button role="tab" aria-selected="false" data-pagina="modelo">Cartera Modelo</button>
+      <button role="tab" aria-selected="false" data-pagina="diario">Diario</button>
+      <button role="tab" aria-selected="false" data-pagina="empresa">Ficha de empresa</button>
+      <button role="tab" aria-selected="false" data-pagina="radar">Radar</button>
+      <button role="tab" aria-selected="false" data-pagina="calendario">Calendario</button>
+      <button role="tab" aria-selected="false" data-pagina="agentes">Lanzar agentes</button>
+      <button role="tab" aria-selected="false" data-pagina="ecosistema">Ecosistema</button>
+    </div>
+
+    <div class="recorrido-paginas">
+      <article class="pagina" id="p-patrimonio">
+        <h3>Patrimonio</h3>
+        <p>Todo lo que tienes, en euros: la cartera de acciones, los fondos, las cuentas bancarias y depósitos, las criptomonedas y los inmuebles, menos las deudas. Por titular (a tu nombre o de una sociedad, por ejemplo) o consolidado, y con su evolución en el tiempo.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Patrimonio"><img loading="lazy" src="img/oscuro/patrimonio.jpg" width="1600" height="996" alt="Página Patrimonio, visión global: patrimonio neto, invertible y liquidez disponible, con el reparto por clase de activo y por cuenta."></button><figcaption>Visión global: patrimonio neto, invertible y liquidez, por clase de activo y por cuenta.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Evolución del patrimonio neto, el invertible, los activos y las deudas."><img loading="lazy" src="img/oscuro/patrimonio-evolucion.jpg" width="1600" height="996" alt="Página Evolución del patrimonio: gráfico del patrimonio neto, el invertible, los activos y las deudas a lo largo del tiempo."></button><figcaption>Evolución: patrimonio neto, invertible, activos y deudas a lo largo del tiempo.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Liquidez: cuentas bancarias, depósitos y efectivo con su saldo."><img loading="lazy" src="img/oscuro/patrimonio-liquidez.jpg" width="1600" height="996" alt="Página Liquidez: cuentas bancarias, depósitos y efectivo con su saldo, divisa, titular y fecha del saldo."></button><figcaption>Liquidez: cuentas bancarias, depósitos y efectivo, con un saldo apuntado de vez en cuando.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Criptomonedas: posiciones, coste, resultado y TIR."><img loading="lazy" src="img/oscuro/patrimonio-cripto.jpg" width="1600" height="996" alt="Página Criptomonedas: valor, coste, resultado y TIR, con las posiciones y las cuentas de exchange y wallet."></button><figcaption>Cripto: posiciones por exchange y wallet, con coste, resultado y TIR.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Inmuebles: valoraciones, revalorización y rentabilidad."><img loading="lazy" src="img/oscuro/patrimonio-inmuebles.jpg" width="1600" height="996" alt="Página Inmuebles: valor, coste de compra, revalorización y renta neta, con cada inmueble y sus valoraciones."></button><figcaption>Inmuebles: valoraciones con fecha, revalorización y rentabilidad del alquiler.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Deudas: hipotecas y préstamos con lo pendiente y la cuota."><img loading="lazy" src="img/oscuro/patrimonio-deudas.jpg" width="1600" height="996" alt="Página Deudas: pendiente, cuota mensual e intereses que quedan, con cada hipoteca y préstamo."></button><figcaption>Deudas: hipotecas y préstamos, con lo pendiente calculado cada día.</figcaption></figure>
+      </article>
+
+      <article class="pagina" id="p-cartera">
+        <h3>Cartera</h3>
+        <p>Las posiciones del broker con su peso, repartidas por industria y por factor. Los precios se actualizan solos cada cinco minutos con cotizaciones de Yahoo y tipos de cambio del BCE.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Cartera"><img loading="lazy" src="img/oscuro/cartera.jpg" width="1600" height="996" alt="Página Cartera: número de posiciones, valor, caja y valor liquidativo; mapa de pesos por posición y tartas por industria y por factor."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-operaciones">
+        <h3>Operaciones</h3>
+        <p>Compras y ventas, dividendos, caja y opciones. Se pueden dar de alta a mano o importar del extracto de actividad de Interactive Brokers, en CSV o PDF: cada importación cuadra posiciones y caja con el extracto y se puede deshacer.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Operaciones"><img loading="lazy" src="img/oscuro/operaciones.jpg" width="1600" height="996" alt="Página Operaciones: pestañas de compras y ventas, dividendos, caja y opciones, con la lista de movimientos."></button><figcaption>Compras y ventas.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Dividendos: bruto, retención y neto de cada cobro."><img loading="lazy" src="img/oscuro/operaciones-dividendos.jpg" width="1600" height="996" alt="Pestaña Dividendos: filtros por divisa y año y la lista de dividendos con bruto, retención y neto."></button><figcaption>Dividendos: bruto, retención y neto de cada cobro.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Caja: el saldo de cada divisa, su conversión a euros y el ajuste con el saldo real."><img loading="lazy" src="img/oscuro/operaciones-caja.jpg" width="1600" height="996" alt="Pestaña Caja: saldo de cada divisa con su conversión a euros y el ajuste de la caja en euros."></button><figcaption>Caja: el saldo de cada divisa, su conversión a euros y el ajuste con el saldo real.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Opciones: contratos abiertos, primas cobradas y caja comprometida por las puts vendidas."><img loading="lazy" src="img/oscuro/operaciones-opciones.jpg" width="1600" height="996" alt="Pestaña Opciones: valor de las abiertas, resultado latente y realizado, primas del año y caja comprometida, con la tabla de contratos abiertos."></button><figcaption>Opciones: contratos abiertos, primas cobradas y caja comprometida por las puts vendidas.</figcaption></figure>
+      </article>
+
+      <article class="pagina" id="p-historico">
+        <h3>Histórico</h3>
+        <p>El resultado de cada empresa por la que has pasado, abierta o cerrada: compras, ventas, dividendos, resultado en euros y rentabilidad.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Histórico"><img loading="lazy" src="img/oscuro/historico.jpg" width="1600" height="996" alt="Página Histórico: tabla de empresas con estado, fechas, días en cartera, compras, ventas, dividendos y resultado."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-fondos">
+        <h3>Fondos</h3>
+        <p>Los fondos de inversión, dentro de Patrimonio y aparte de la cuenta del broker. Valor liquidativo diario cuando Yahoo lo publica y, si no, el que introduces cada mes. También guarda los fondos cerrados o traspasados.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Fondos"><img loading="lazy" src="img/oscuro/fondos.jpg" width="1600" height="996" alt="Página Fondos de inversión: valor, aportado y resultado, con la tabla de fondos abiertos y la de fondos cerrados."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-modelo">
+        <h3>Cartera Modelo</h3>
+        <p>Una cartera de referencia para comparar con la tuya: pesos, precio inicial, objetivo e incertidumbre de cada acción, por sector y por industria.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Cartera Modelo"><img loading="lazy" src="img/oscuro/modelo.jpg" width="1600" height="996" alt="Página Cartera Modelo: mapa de pesos por acción y tartas por sector y por industria."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-diario">
+        <h3>Diario de inversión</h3>
+        <p>Una tesis por empresa. Con tu valor estimado calcula el potencial, el precio máximo de compra y el margen de seguridad, y enseña al lado el peso real, el de la cartera modelo y el próximo evento.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura del Diario"><img loading="lazy" src="img/oscuro/diario.jpg" width="1600" height="996" alt="Página Diario de inversión: tabla de empresas en cartera con rol, precio, objetivo, potencial, precio máximo de compra, margen de seguridad, peso e incertidumbre."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-empresa">
+        <h3>Ficha de empresa</h3>
+        <p>Todo lo de un valor en una página: precio, objetivo, tu posición, la cotización con tus compras y ventas marcadas, el diario y sus eventos. Desde aquí se lanzan los agentes para esa empresa.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de la ficha de empresa"><img loading="lazy" src="img/oscuro/empresa.jpg" width="1600" height="996" alt="Ficha de una empresa: precio, objetivo, precio máximo de compra y posición, con el gráfico de cotización, el objetivo y el precio medio."></button><figcaption>La cabecera de la ficha y la cotización, con el objetivo y el precio medio.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: El diario de la empresa: negocio, oportunidad, catalizador, valor estimado, riesgos, KPIs a vigilar e incertidumbre."><img loading="lazy" src="img/oscuro/empresa-diario.jpg" width="1600" height="996" alt="Bloques del diario de una empresa: el negocio, la oportunidad, el catalizador, valor estimado, dividendo, regla de salida, riesgos, KPIs a vigilar e incertidumbre."></button><figcaption>El diario de la empresa: negocio, oportunidad, catalizador, valor estimado, riesgos, KPIs a vigilar e incertidumbre.</figcaption></figure>
+      </article>
+
+      <article class="pagina" id="p-calendario">
+        <h3>Calendario</h3>
+        <p>Resultados, juntas, dividendos y catalizadores de la cartera y la watchlist, con su impacto, su certeza y la fuente. Lo rellena el agente Actualizar calendario y sugiere fechas desde Yahoo.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura del Calendario"><img loading="lazy" src="img/oscuro/calendario.jpg" width="1600" height="996" alt="Página Calendario de eventos: filtros por horizonte, estado, impacto y certeza, y la lista de próximos eventos por día."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-analisis">
+        <h3>Análisis</h3>
+        <p>La evolución real de la cartera desde la primera operación (TIR, rentabilidad TWR, comparación con el índice mundial y caída máxima) y un análisis de riesgo a 36 meses con los pesos de hoy.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Análisis"><img loading="lazy" src="img/oscuro/analisis.jpg" width="1600" height="996" alt="Página Análisis: TIR, rentabilidad TWR, índice ACWI y caída máxima, con gráficos de valor de la cartera y de rentabilidad acumulada."></button><figcaption>Evolución real: TIR, TWR, índice mundial y caída máxima.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Barbell: cuánto pesa la parte estable y la convexa frente al objetivo, rol a rol."><img loading="lazy" src="img/oscuro/analisis-barbell.jpg" width="1600" height="996" alt="Bloque Barbell: peso de la parte estable y de la convexa frente a su objetivo, y el desglose por rol."></button><figcaption>Barbell: cuánto pesa la parte estable y la convexa frente al objetivo, rol a rol.</figcaption></figure>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura: Riesgo a 36 meses: Sharpe, Sortino, beta, diversificación y la contribución de cada posición al riesgo."><img loading="lazy" src="img/oscuro/analisis-riesgo.jpg" width="1600" height="996" alt="Tablas de rentabilidad y riesgo (Sharpe, Sortino, beta) y de calidad de la cartera, y el riesgo por posición."></button><figcaption>Riesgo a 36 meses: Sharpe, Sortino, beta, diversificación y la contribución de cada posición al riesgo.</figcaption></figure>
+      </article>
+
+      <article class="pagina" id="p-radar">
+        <h3>Radar</h3>
+        <p>Todos los valores que sigues: cartera, watchlist y seguimiento. Para cada uno, qué tienes hecho (diario, modelo, resultados, tesis, valoración). Los nuevos se buscan por ticker, nombre o ISIN.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Radar"><img loading="lazy" src="img/oscuro/radar.jpg" width="1600" height="996" alt="Página Radar: buscador de valores y tabla con categoría, posición y el estado del diario, el modelo, los resultados, la tesis y la valoración."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-agentes">
+        <h3>Lanzar agentes</h3>
+        <p>El panel de los agentes, en Herramientas. Eliges el ticker y los parámetros, pulsas Lanzar y se abre una terminal con Claude y la instrucción ya enviada. Cada tarjeta avisa de lo que el agente necesita haber hecho antes.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Lanzar agentes"><img loading="lazy" src="img/oscuro/agentes.jpg" width="1600" height="996" alt="Página Lanzar agentes: el flujo de los agentes y una tarjeta por agente (Modelo histórico, Resumen, Revisión con analistas, Tesis rápida, Tesis, Actualizar calendario y New-cia) con sus campos y el botón Lanzar."></button></figure>
+      </article>
+
+      <article class="pagina" id="p-ecosistema">
+        <h3>Ecosistema</h3>
+        <p>Cómo encaja todo: la Matriz de KPIs que se vigilan en cada empresa según su sector y situación, la clasificación GICS y una explicación del ecosistema completo.</p>
+        <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de Ecosistema"><img loading="lazy" src="img/oscuro/ecosistema.jpg" width="1600" height="996" alt="Página Ecosistema, pestaña Matriz de KPIs: indicadores transversales por bloque (flujo de caja, cuenta de resultados) con qué buscar y la señal de alerta."></button></figure>
+      </article>
+    </div>
+  </div>
+
+  <ul class="detalles">
+    <li><strong>Tarea diaria.</strong> Cada noche actualiza tipos de cambio, cotizaciones y valores liquidativos, y hace una copia de seguridad de la base de datos.</li>
+    <li><strong>Tus datos, en tu base de datos.</strong> MySQL en tu PC o en un hosting tuyo; en el segundo caso puedes usar la Bitácora desde varios ordenadores.</li>
+    <li><strong>Fuentes.</strong> Yahoo Finance para precios, ROIC para identificar valores y el BCE para los tipos de cambio.</li>
+  </ul>
+</section>
+
+<section id="screener" class="bloque">
+  <h2>El Screener</h2>
+  <p class="intro">Una web local aparte, en <code>http://127.0.0.1:8001</code>, para buscar acciones por criterios financieros. Los datos se consultan en vivo a Yahoo Finance.</p>
+
+  <div class="capturas-dos">
+    <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de los filtros del Screener"><img loading="lazy" src="img/screener-filtros.jpg" width="1600" height="996" alt="Filtros del Screener: nombre, mercado, sector y orden, y bloques de métricas con mínimo y máximo: básicos, valoración, dividendos, rentabilidad, crecimiento, solidez financiera, riesgo y analistas, y volumen."></button><figcaption>Los filtros: mercado, sector y 41 métricas en bloques, cada una con su mínimo y su máximo.</figcaption></figure>
+    <figure class="captura"><button type="button" class="ampliar" aria-label="Ampliar la captura de los resultados del Screener"><img loading="lazy" src="img/screener-resultados.jpg" width="1600" height="996" alt="Resultados del Screener: lista de empresas con ticker, bolsa, precio y las métricas de valoración, y un botón Añadir a Radar en cada fila."></button><figcaption>Los resultados, con una pestaña por bloque de métricas y el botón «Añadir a Radar» en cada fila.</figcaption></figure>
+  </div>
+
+  <ul class="detalles">
+    <li><strong>Qué se puede filtrar.</strong> Valoración, dividendos, rentabilidad, crecimiento, solidez financiera, riesgo y analistas, y volumen.</li>
+    <li><strong>De la búsqueda a Radar.</strong> «Añadir a Radar» da de alta la empresa en la Bitácora como Seguimiento, con un comentario si quieres.</li>
+    <li><strong>Sin base de datos.</strong> No guarda nada: cada búsqueda trae los datos del momento.</li>
+  </ul>
+</section>
+
+<section id="agentes" class="bloque">
+  <h2>Los agentes</h2>
+  <p class="intro">Son agentes de Claude Code: trabajan en una terminal, te preguntan y esperan tu aprobación. Leen de la Bitácora el contexto de cada empresa y escriben en ella lo que confirmas.</p>
+
+  <ol class="flujo">
+    <li>
+      <span class="paso">1</span>
+      <h3>Modelo histórico</h3>
+      <code>/modelo-historico TICKER</code>
+      <p>Descarga los informes anuales y monta un Excel con el histórico y el modelo: segmentos, KPIs, deuda neta, balance, cuenta de resultados y flujo de caja.</p>
+    </li>
+    <li>
+      <span class="paso">2</span>
+      <h3>Resumen</h3>
+      <code>/resumen TICKER</code>
+      <p>PDF de los resultados del periodo y su conference call: cifras frente al consenso, mensajes y tono de la dirección, preguntas de los analistas y qué vigilar.</p>
+    </li>
+    <li>
+      <span class="paso">2b</span>
+      <h3>Revisión con analistas</h3>
+      <code>/revision TICKER</code>
+      <p>Contrasta el Resumen con los análisis de analistas externos que dejes en la carpeta de la empresa.</p>
+    </li>
+    <li>
+      <span class="paso">3</span>
+      <h3>Tesis rápida</h3>
+      <code>/tesis-rapida TICKER</code>
+      <p>PDF con un memo de inversión o una tesis visual, a partir del Resumen y del diario.</p>
+    </li>
+    <li>
+      <span class="paso">4</span>
+      <h3>Tesis</h3>
+      <code>/tesis TICKER</code>
+      <p>La tesis completa, a cuatro años y con su DCF, en PDF y Excel. Con <code>/tesis revisar</code> la pone al día tras unos resultados.</p>
+    </li>
+  </ol>
+
+  <div class="piezas">
+    <article>
+      <h3>Actualizar calendario</h3>
+      <code>/actualizar-calendario</code>
+      <p>Busca los próximos eventos de la cartera y la watchlist y los publica en el Calendario, con su fuente.</p>
+    </article>
+    <article>
+      <h3>New-cia</h3>
+      <code>/new-cia TICKER</code>
+      <p>Primera aproximación a una compañía nueva: la da de alta en Radar, la investiga y te propone cómo rellenar su diario.</p>
+    </article>
+  </div>
+</section>
+
+<section id="instalar" class="bloque">
+  <h2>Cómo se instala</h2>
+  <p class="intro">El instalador solo descarga: no sube nada a internet. Se puede repetir las veces que haga falta, porque se salta lo que ya está hecho.</p>
+
+  <div class="columnas">
+    <div>
+      <h3>Antes de empezar</h3>
+      <ul class="lista">
+        <li id="acceso"><strong>Acceso a los repositorios.</strong> Crea una cuenta gratuita en GitHub y escribe a <a href="mailto:juanjose.fajardo@gmail.com">juanjose.fajardo@gmail.com</a> con tu usuario para pedir acceso de lectura. Acepta la invitación antes de lanzar el instalador.</li>
+        <li><strong>Dónde guardar tus datos.</strong> El instalador puede instalar MySQL en tu equipo, que es lo más sencillo, o usar una base de datos MySQL 8.0 o superior que ya tengas. MariaDB no sirve.</li>
+        <li><strong>Una clave de ROIC</strong>, gratuita en roic.ai, para los datos de mercado.</li>
+        <li><strong>Una cuenta de Claude</strong> con acceso a Claude Code, que usan todos los agentes.</li>
+        <li><strong>Microsoft Excel</strong> de escritorio, para abrir los modelos.</li>
+        <li><strong>Permisos de administrador</strong> en Windows.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>En Windows</h3>
+      <ol class="lista">
+        <li>Crea una carpeta, mejor vacía, por ejemplo <code>D:\Finanzas</code>. Todo se instala dentro de ella.</li>
+        <li>Descomprime ahí los tres ficheros del ZIP.</li>
+        <li>Botón derecho sobre <code>instalar_ecosistema.bat</code> › <em>Ejecutar como administrador</em>.</li>
+        <li>Lee la bienvenida y sigue las fases. Si se para, te dice qué hacer y cómo continuar.</li>
+      </ol>
+      <h3>En Mac</h3>
+      <ol class="lista">
+        <li>Crea la carpeta, mejor <code>~/Finanzas</code>, y descomprime ahí el ZIP.</li>
+        <li>Abre Terminal, entra en la carpeta con <code>cd</code> y ejecuta <code>bash instalar_ecosistema.sh</code>, sin <code>sudo</code>.</li>
+      </ol>
+    </div>
+  </div>
+
+  <h3>Qué hace, fase a fase</h3>
+  <ol class="fases">
+    <li><strong>Revisar el equipo.</strong> Solo mira qué hay y enseña el plan.</li>
+    <li><strong>Programas.</strong> Git, Python 3.14, la terminal y Claude Code.</li>
+    <li><strong>Carpetas.</strong> Herramientas Claude y Portfolio.</li>
+    <li><strong>Código.</strong> Clona los repositorios.</li>
+    <li><strong>Bitácora.</strong> Entorno, base de datos y tablas.</li>
+    <li><strong>Librerías</strong> del Screener y los agentes.</li>
+    <li><strong>Tokens</strong> para que los agentes hablen con la Bitácora.</li>
+    <li><strong>Tarea diaria</strong> de precios y copia de seguridad.</li>
+    <li><strong>Comprobar</strong> que todo arranca.</li>
+  </ol>
+  <p class="intro">Al final enseña lo que ha hecho y lo poco que queda a mano, como iniciar sesión en Claude. Las instrucciones completas van en el ZIP. Para actualizar más adelante no hay que volver aquí: la Bitácora lo hace desde <em>Herramientas › Actualizar</em>.</p>
+</section>
+
+</main>
+
+<footer class="pie">
+  <p>Bitácora del Inversor · por Juan José Fajardo · <a href="mailto:juanjose.fajardo@gmail.com">juanjose.fajardo@gmail.com</a></p>
+  <p class="letra-pequena">Herramienta personal de seguimiento. No es asesoramiento financiero. Las capturas muestran datos de demostración.</p>
+</footer>
+
+<dialog class="visor" aria-label="Captura ampliada">
+  <form method="dialog"><button class="cerrar" aria-label="Cerrar">Cerrar</button></form>
+  <img alt="">
+</dialog>
+
+<script>
+(function () {
+  // Destacar la descarga del sistema del visitante
+  var esMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+  var mia = document.querySelector('.descarga[data-so="' + (esMac ? 'mac' : 'win') + '"]');
+  if (mia) { mia.classList.add('mia'); if (esMac) mia.parentNode.insertBefore(mia, mia.parentNode.firstChild); }
+
+  // Versión del instalador (la escribe actualizar_descargas)
+  fetch('descargas/version.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
+    if (!v || !v.version) return;
+    var f = (v.fecha || '').split('-');
+    var texto = 'Versión ' + v.version + (f.length === 3 ? ' · ' + f[2] + '/' + f[1] + '/' + f[0] : '');
+    document.querySelectorAll('[data-version]').forEach(function (e) { e.textContent = texto; });
+  }).catch(function () {});
+
+  // Recorrido por pestañas
+  var recorrido = document.querySelector('.recorrido');
+  var pestanas = recorrido.querySelectorAll('[role="tab"]');
+  recorrido.classList.add('con-pestanas');
+  function elegir(nombre) {
+    pestanas.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.pagina === nombre ? 'true' : 'false'); });
+    recorrido.querySelectorAll('.pagina').forEach(function (p) { p.hidden = p.id !== 'p-' + nombre; });
+  }
+  pestanas.forEach(function (b) { b.addEventListener('click', function () { elegir(b.dataset.pagina); }); });
+  elegir(pestanas[0].dataset.pagina);
+
+  // Ampliar capturas
+  var visor = document.querySelector('.visor');
+  if (visor.showModal) {
+    document.querySelectorAll('.ampliar').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var img = b.querySelector('img');
+        visor.querySelector('img').src = img.src;
+        visor.querySelector('img').alt = img.alt;
+        visor.showModal();
+      });
+    });
+    visor.addEventListener('click', function (e) { if (e.target === visor) visor.close(); });
+  }
+})();
+</script>
+</body>
+</html>
