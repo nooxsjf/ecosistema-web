@@ -12,7 +12,7 @@ la Bitácora, el Screener y los agentes. HTML y CSS a mano, sin dependencias ni 
 | `img/screener-*.jpg` | Capturas del Screener (solo tiene tema claro). |
 | `img/*.jpg` (el resto) | Capturas antiguas de la Bitácora 1.5 con el tema claro. La página no las usa y `.gitignore` las deja fuera del repositorio. |
 | `descargas/` | Los dos ZIP del instalador y `version.json`, que la página lee para enseñar la versión. |
-| `actualizar_descargas.bat` | Regenera `descargas/` desde `..\instalador-ecosistema`. |
+| `actualizar_descargas.bat` | Regenera `descargas/` y la versión de `index.html` desde `..\instalador-ecosistema`. Lo lanza el hook del instalador. |
 
 ## Cómo se publica
 
@@ -22,7 +22,14 @@ en uno o dos minutos.
 
 ## Cuando cambie el instalador
 
-Doble clic en `actualizar_descargas.bat` y después commit y push. Si no, la web sigue ofreciendo la versión anterior.
+No hay que hacer nada: los hooks de `instalador-ecosistema` lo hacen solos.
+
+- **Commit en el instalador** (`post-commit`): lanza `actualizar_descargas.ps1`, que regenera los ZIP, `version.json`
+  y la versión escrita en `index.html`, y hace commit aquí.
+- **Push del instalador** (`pre-push`): sube también esta web si tiene commits sin subir.
+
+Si el hook avisa de que se ha saltado la web (cambios sin commit en el instalador o en esta carpeta), doble clic en
+`actualizar_descargas.bat` cuando esté todo en commit, y después commit y push aquí.
 
 ## Antes de publicar
 
