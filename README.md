@@ -3,6 +3,8 @@
 Página pública (GitHub Pages) para descargar los instaladores de Windows y Mac y explicar el ecosistema:
 la Bitácora, el Screener y los agentes. HTML y CSS a mano, sin dependencias ni compilación.
 
+**Web publicada:** https://nooxsjf.github.io/ecosistema-web/
+
 | Fichero | Qué es |
 |---|---|
 | `index.html`, `estilos.css` | La página. |
@@ -12,12 +14,11 @@ la Bitácora, el Screener y los agentes. HTML y CSS a mano, sin dependencias ni 
 | `descargas/` | Los dos ZIP del instalador y `version.json`, que la página lee para enseñar la versión. |
 | `actualizar_descargas.bat` | Regenera `descargas/` desde `..\instalador-ecosistema`. |
 
-## Publicar por primera vez
+## Cómo se publica
 
-1. Crea en GitHub un repositorio **público** (por ejemplo `nooxsjf/ecosistema-web`).
-2. Desde esta carpeta: `git init -b main`, `git add -A`, `git commit -m "Web del ecosistema"`,
-   `git remote add origin https://github.com/nooxsjf/ecosistema-web.git`, `git push -u origin main`.
-3. En el repositorio: Settings › Pages › Source: *Deploy from a branch* › `main` y `/ (root)`.
+El repositorio público `nooxsjf/ecosistema-web` tiene GitHub Pages activado desde la rama `main`, en la raíz
+(Settings › Pages › *Deploy from a branch* › `main` y `/ (root)`). Cada push a `main` vuelve a publicar la web
+en uno o dos minutos.
 
 ## Cuando cambie el instalador
 
