@@ -1,7 +1,7 @@
 # Web del ecosistema
 
 Página pública (GitHub Pages) para descargar los instaladores de Windows y Mac y explicar el ecosistema:
-la Bitácora, el Screener y los agentes. HTML y CSS a mano, sin dependencias ni compilación.
+la Bitácora, el Screener, los agentes y la lanzadera de servicios. HTML y CSS a mano, sin dependencias ni compilación.
 
 **Web publicada:** https://nooxsjf.github.io/ecosistema-web/
 

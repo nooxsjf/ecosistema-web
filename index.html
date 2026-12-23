@@ -16,6 +16,7 @@
     <a href="#bitacora">La Bitácora</a>
     <a href="#screener">Screener</a>
     <a href="#agentes">Agentes</a>
+    <a href="#lanzadera">Lanzadera</a>
     <a href="#instalar">Instalar</a>
     <a class="boton pequeno" href="#descargar">Descargar</a>
   </nav>
@@ -55,7 +56,7 @@
 
 <section id="que-es" class="bloque">
   <h2>Qué incluye</h2>
-  <p class="intro">Tres piezas que se hablan entre sí. La Bitácora es el centro: guarda los datos y desde ella se lanzan los agentes, que le devuelven lo que encuentran.</p>
+  <p class="intro">Tres piezas que se hablan entre sí, y una lanzadera para manejarlas. La Bitácora es el centro: guarda los datos y desde ella se lanzan los agentes, que le devuelven lo que encuentran.</p>
   <div class="piezas">
     <article>
       <h3>Bitácora</h3>
@@ -68,6 +69,10 @@
     <article>
       <h3>Screener</h3>
       <p>Busca acciones por 41 métricas con datos de Yahoo Finance y da de alta en Radar las que te interesen.</p>
+    </article>
+    <article>
+      <h3>Lanzadera de servicios</h3>
+      <p>Una ventana en el escritorio para encender y apagar la Bitácora y el Screener, ver si están en marcha y lanzar los agentes sin abrir carpetas ni terminales.</p>
     </article>
   </div>
 </section>
@@ -259,6 +264,32 @@
   </div>
 </section>
 
+<section id="lanzadera" class="bloque">
+  <h2>La lanzadera de servicios</h2>
+  <p class="intro">Una aplicación de escritorio, para Windows y Mac, que reúne en una sola ventana todo lo que hay que arrancar. En vez de buscar el <code>.bat</code> de la Bitácora, el del Screener y la carpeta de cada agente, abres la lanzadera desde su acceso del Escritorio y lo tienes todo a un clic.</p>
+
+  <div class="piezas">
+    <article>
+      <h3>Encender y apagar</h3>
+      <p>Cada servicio, la Bitácora (puerto 8000) y el Screener (8001), tiene su interruptor, y hay botones para arrancar o parar todos a la vez. Arrancan sin ventanas de consola y, cuando responden, se abre el navegador.</p>
+    </article>
+    <article>
+      <h3>Ver cómo están</h3>
+      <p>La caja de cada servicio cambia de color: verde si está en marcha, ámbar mientras arranca, azul si lo arrancaste por otro lado (con el <code>.bat</code>, por ejemplo) y gris si está parado. Cada servicio tiene su log y botones para abrirlo en el navegador o ir a su carpeta.</p>
+    </article>
+    <article>
+      <h3>Lanzar los agentes</h3>
+      <p>Los mismos agentes que en <em>Herramientas › Lanzar agentes</em> de la Bitácora: escribes el ticker y los argumentos, y se abre una terminal con Claude Code, en la carpeta del agente, con la instrucción ya enviada y el modelo que le corresponde.</p>
+    </article>
+  </div>
+
+  <ul class="detalles">
+    <li><strong>Se instala sola.</strong> El instalador del ecosistema la prepara con la Bitácora ya dada de alta y te ofrece el acceso del Escritorio (en Mac, una app en Aplicaciones). El actualizador la mantiene al día.</li>
+    <li><strong>Ordenada.</strong> Al cerrarla, para los servicios que arrancó ella. Si quieres parar uno que arrancó otro programa, antes te lo pregunta.</li>
+    <li><strong>Ampliable.</strong> Desde <em>Configuración</em> puedes añadir otros proyectos tuyos con sus webs y skills; cada uno sale en su pestaña.</li>
+  </ul>
+</section>
+
 <section id="instalar" class="bloque">
   <h2>Cómo se instala</h2>
   <p class="intro">El instalador solo descarga: no sube nada a internet. Se puede repetir las veces que haga falta, porque se salta lo que ya está hecho.</p>
@@ -298,10 +329,10 @@
     <li><strong>Carpetas.</strong> Herramientas Claude y Portfolio.</li>
     <li><strong>Código.</strong> Clona los repositorios.</li>
     <li><strong>Bitácora.</strong> Entorno, base de datos y tablas.</li>
-    <li><strong>Librerías</strong> del Screener y los agentes.</li>
+    <li><strong>Librerías</strong> del Screener, los agentes y la lanzadera.</li>
     <li><strong>Tokens</strong> para que los agentes hablen con la Bitácora.</li>
     <li><strong>Tarea diaria</strong> de precios y copia de seguridad.</li>
-    <li><strong>Comprobar</strong> que todo arranca.</li>
+    <li><strong>Comprobar</strong> que todo arranca, y ofrecer los accesos a la Bitácora y a la lanzadera.</li>
   </ol>
   <p class="intro">Al final enseña lo que ha hecho y lo poco que queda a mano, como iniciar sesión en Claude. Las instrucciones completas van en el ZIP. Para actualizar más adelante no hay que volver aquí: la Bitácora lo hace desde <em>Herramientas › Actualizar</em>.</p>
 </section>
