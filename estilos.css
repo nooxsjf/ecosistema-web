@@ -139,6 +139,7 @@ code {
 .ampliar { all: unset; display: block; cursor: zoom-in; width: 100%; }
 .ampliar:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 10px; }
 .captura-portada { margin-bottom: 1rem; }
+.captura-lanzadera { max-width: 52rem; margin: 2.5rem auto 0; }
 .pagina .captura + .captura { margin-top: 2rem; }
 .pagina .captura figcaption { text-align: left; }
 

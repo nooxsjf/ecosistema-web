@@ -10,6 +10,7 @@ la Bitácora, el Screener, los agentes y la lanzadera de servicios. HTML y CSS a
 | `index.html`, `estilos.css` | La página. |
 | `img/oscuro/` | Capturas de la Bitácora 2.0 en modo demo con el tema oscuro (1600 × 996): las que usa la página. |
 | `img/screener-*.jpg` | Capturas del Screener (solo tiene tema claro). |
+| `img/oscuro/lanzadera.jpg` | Captura de la lanzadera de servicios (1600 × 1248, ventana completa con solo la Bitácora financiera). |
 | `img/*.jpg` (el resto) | Capturas antiguas de la Bitácora 1.5 con el tema claro. La página no las usa y `.gitignore` las deja fuera del repositorio. |
 | `descargas/` | Los dos ZIP del instalador y `version.json`, que la página lee para enseñar la versión. |
 | `actualizar_descargas.bat` | Regenera `descargas/` y la versión de `index.html` desde `..\instalador-ecosistema`. Lo lanza el hook del instalador. |
